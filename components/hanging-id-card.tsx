@@ -399,7 +399,7 @@ export function HangingIdCard({ className = '' }: HangingIdCardProps) {
                             border: '1px solid rgba(148,179,207,0.3)',
                             boxShadow: '0 3px 8px rgba(0,0,0,0.34)',
                             background: '#080c12' }}>
-                <Image src="/portrait.jpg" alt="Vishnu Natarajan"
+                <Image src="/portrait.png" alt="Vishnu Natarajan"
                        fill priority sizes="120px"
                        style={{ objectFit: 'cover', objectPosition: 'center 18%' }} />
                 {/* Corner marks */}
@@ -419,7 +419,7 @@ export function HangingIdCard({ className = '' }: HangingIdCardProps) {
                   </div>
                   <div style={{ fontFamily: 'var(--font-space),monospace', fontSize: '9px',
                                 fontWeight: 600, color: '#d2deeb', letterSpacing: '0.035em', marginTop: '3px' }}>
-                    ID PENDING
+                    {portfolio.studentId}
                   </div>
                 </div>
                 <div>

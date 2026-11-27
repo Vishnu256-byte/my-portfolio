@@ -18,6 +18,7 @@ export const portfolio = {
   subtitle: 'Aspiring Software Developer',
   degree: 'B.E. Computer Science and Engineering',
   college: 'SRM TRP Engineering College',
+  studentId: '814724104172',
   graduationYear: '2028',
   location: 'Tamil Nadu, India',
   codingLevel: 'Intermediate',
