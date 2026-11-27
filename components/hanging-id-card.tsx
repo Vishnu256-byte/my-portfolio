@@ -426,8 +426,9 @@ export function HangingIdCard({ className = '' }: HangingIdCardProps) {
                   <div style={{ fontSize: '7.5px', color: '#8294a8', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
                     Email
                   </div>
-                  <div style={{ fontSize: '9px', fontWeight: 600, color: '#d2deeb',
-                                letterSpacing: '0.035em', marginTop: '3px' }}>
+                  <div style={{ fontSize: '6.25px', fontWeight: 600, color: '#d2deeb',
+                                letterSpacing: 0, lineHeight: 1.25, marginTop: '3px',
+                                overflowWrap: 'anywhere' }}>
                     {portfolio.email}
                   </div>
                 </div>
@@ -490,7 +491,9 @@ export function HangingIdCard({ className = '' }: HangingIdCardProps) {
                   return <rect key={i} x={x} y="0" width={w * 0.65} height="18" fill="#334155" />
                 })}
               </svg>
-              <span style={{ fontFamily: 'monospace', fontSize: '5.5px', color: '#718295', letterSpacing: '0.12em' }}>
+              <span style={{ fontFamily: 'monospace', fontSize: '4.5px', color: '#718295',
+                             letterSpacing: '0.02em', textAlign: 'right', maxWidth: '108px',
+                             overflowWrap: 'anywhere' }}>
                 {portfolio.email}
               </span>
             </div>
