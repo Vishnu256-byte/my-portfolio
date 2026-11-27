@@ -424,11 +424,11 @@ export function HangingIdCard({ className = '' }: HangingIdCardProps) {
                 </div>
                 <div>
                   <div style={{ fontSize: '7.5px', color: '#8294a8', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-                    Class
+                    Email
                   </div>
                   <div style={{ fontSize: '9px', fontWeight: 600, color: '#d2deeb',
                                 letterSpacing: '0.035em', marginTop: '3px' }}>
-                    CLASS OF {portfolio.graduationYear}
+                    {portfolio.email}
                   </div>
                 </div>
               </div>
@@ -491,7 +491,7 @@ export function HangingIdCard({ className = '' }: HangingIdCardProps) {
                 })}
               </svg>
               <span style={{ fontFamily: 'monospace', fontSize: '5.5px', color: '#718295', letterSpacing: '0.12em' }}>
-                CLASS OF {portfolio.graduationYear}
+                {portfolio.email}
               </span>
             </div>
           </div>
